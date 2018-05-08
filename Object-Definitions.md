@@ -1,3 +1,4 @@
+```
 type User {
     id: String
     firstName: String
@@ -41,3 +42,5 @@ type User {
   type Mutation {
     #WIP
   }
+
+```
